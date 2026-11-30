@@ -1,69 +1,76 @@
 <p>
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bassonrichard/Bassonrichard/main/assets/header-compact.svg" />
-    <img src="https://raw.githubusercontent.com/bassonrichard/Bassonrichard/main/assets/header.svg" alt="Richard Basson — Agentic systems. Real products. Software engineering from South Africa." width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/bassonrichard/Bassonrichard/main/assets/linkedin-banner.png" alt="Here to build cool shit. Architecture | Delivery | Engineering Leadership." width="100%" />
 </p>
 
+# Richard Basson
+
+**Architecture · Delivery · Engineering leadership**
+
+I’m an engineering lead at [DVT](https://www.dvt.co.za), based in South Africa. I build platforms and products, and help teams improve how they design, deliver, and operate software.
+
+My current focus is **AI-native software engineering**: the architecture, context, and delivery practices that turn agentic capabilities into dependable systems. I care about clear boundaries, useful abstractions, and measuring whether a change actually improves the outcome.
+
 <p>
+  <a href="https://www.linkedin.com/in/richard-basson-42b46b131/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
   <a href="https://www.recipe-nook.com"><b>Recipe Nook</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/bassonrichard/skills"><b>Agent skills</b></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/richard-basson-42b46b131/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://github.com/bassonrichard/skills">Agent skills</a> &nbsp; / &nbsp;
   <a href="https://medium.com/@bassonrichard">Writing</a>
 </p>
 
-I’m a software developer in South Africa building **agentic systems and AI-powered products**. My work spans the tools, memory, skills, and orchestration that make agents useful — and the applications people use them in.
+## How I work
 
-My foundation is **.NET and cloud engineering**. These days, I work across C#, TypeScript, and Python, from agent infrastructure to mobile products.
+| Practice | Focus |
+| :--- | :--- |
+| **Architecture & platform design** | Clear boundaries, distributed systems, integration, and room to evolve |
+| **AI-native delivery** | Explicit specifications, useful context, continuous validation, and repeatable workflows |
+| **Engineering leadership** | Building capability, sharing practices, and keeping architecture connected to delivery |
+| **Evaluation & operations** | Task completion, reliability, observability, and cost per successful outcome |
 
-## Selected work
+## Platforms & products
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Lethe</h3>
-      <p><b>One memory across agents and machines.</b></p>
-      <p>Self-hosted MCP memory for coding agents: a shared, linked Markdown graph with scoped access, expiry, and a dashboard.</p>
-      <p><sub>MCP · Agent memory · Self-hosted infrastructure</sub></p>
+      <p><b>Continuity across agents and machines.</b></p>
+      <p>A shared memory platform for AI agents. Linked knowledge, scoped access, and a manageable memory lifecycle help context carry across tools and sessions.</p>
+      <p><sub>Shared memory · Context continuity · Self-hosting</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://www.recipe-nook.com">Recipe Nook ↗</a></h3>
-      <p><b>From “what’s for dinner?” to a shopping list.</b></p>
-      <p>A meal-planning app that connects recipes to retailer products. Its assistant, Nookie, uses domain skills and tools for meals and shopping.</p>
-      <p><sub>AI product · Agent Framework · React Native · Azure</sub></p>
+      <p><b>From a meal idea to a real shopping list.</b></p>
+      <p>A product connecting meal planning, recipes, and retailer catalogues. Its assistant, Nookie, brings agentic capabilities into everyday decisions about food and shopping.</p>
+      <p><sub>Product delivery · Agentic experiences · Retail integration</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Agent Chat Workflows</h3>
-      <p><b>Compare architectures. Measure the trade-offs.</b></p>
-      <p>Routing, handoffs, magentic orchestration, and skills against a direct-agent control. Shared tools, real model measurements, and a React execution visualiser.</p>
-      <p><sub>Orchestration · Progressive disclosure · Observability</sub></p>
+      <p><b>Make architecture earn its complexity.</b></p>
+      <p>A working comparison of routing, handoffs, orchestration, and skills. Shared tasks and capabilities make the differences in completion, latency, and cost visible.</p>
+      <p><sub>Architecture evaluation · Observability · Trade-offs</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/bassonrichard/skills">Agent skills ↗</a></h3>
-      <p><b>Reusable workflows for coding agents.</b></p>
-      <p>Skills for CI, editable diagrams, UI polish, and more, alongside shared instructions and coding-agent workflows across repositories.</p>
-      <p><sub>SKILL.md · Developer tools · Agent workflows</sub></p>
+      <p><b>Make good practices repeatable.</b></p>
+      <p>Reusable workflows for coding agents, covering delivery pipelines, diagrams, UI refinement, and more. Shared instructions and skills carry practices across repositories.</p>
+      <p><sub>Engineering practices · Reusable workflows · Shared context</sub></p>
     </td>
   </tr>
 </table>
 
-## Engineering focus
+## Writing & speaking
 
-| Area | What I work on |
-| :--- | :--- |
-| **Agent systems** | MCP servers and tools, persistent memory, skills, context management, and orchestration |
-| **Evaluation & delivery** | Task completion, model calls, tokens, latency, and agent workflows across repositories |
-| **Products & data** | React Native, React, Next.js, TypeScript, Python, MongoDB, and Neo4j |
-| **Cloud & backend** | C# / .NET, Microsoft Agent Framework, Azure AI, Container Apps, Docker, Terraform, and CI/CD |
+I share what I learn from building, measuring, and simplifying systems.
 
-## Beyond the core
+- **[I Removed My Agents, and My Agentic Systems Got Better](https://www.linkedin.com/pulse/i-removed-my-agents-agentic-systems-got-better-richard-basson-5gevf)** — Architecture, context, and the cost of completing a task.
+- **[.NET Conf South Africa 2026](https://cptmsdug.dev/dotnet-conf-2026.html)** — A session on simplifying agentic workflows and measuring the result.
+- **[More writing on Medium](https://medium.com/@bassonrichard)** — Software engineering, self-hosted AI, and the lessons behind the implementation.
 
-- **[Holo Damascus](https://github.com/bassonrichard/holo-damascus)** — A Claude theme with generated contour patterns and a prismatic finish.
-- **Agentic Football Cup** — An experiment in agent strategy, prompt iteration, and learning from match results.
-- **[RFP Proposal Kit](https://github.com/bassonrichard/spec-rfp-kit)** — An AI-assisted workflow for turning requirements into structured proposals.
+## Other things I build
+
+[Holo Damascus](https://github.com/bassonrichard/holo-damascus), a Claude theme. [RFP Proposal Kit](https://github.com/bassonrichard/spec-rfp-kit), a structured proposal workflow. Agentic Football Cup, an experiment in agent strategy and iteration.
 
 ---
 
-Interested in agent systems or building AI into a useful product? [Connect on LinkedIn](https://www.linkedin.com/in/richard-basson-42b46b131/).
+Building a platform, improving engineering practice, or putting agents to work? [Let’s connect](https://www.linkedin.com/in/richard-basson-42b46b131/).
