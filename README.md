@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/header-compact.svg" />
-    <img src="assets/header.svg" alt="Richard Basson — Agentic systems. Real products. Software engineering from South Africa." width="100%" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bassonrichard/Bassonrichard/main/assets/header-compact.svg" />
+    <img src="https://raw.githubusercontent.com/bassonrichard/Bassonrichard/main/assets/header.svg" alt="Richard Basson — Agentic systems. Real products. Software engineering from South Africa." width="100%" />
   </picture>
 </p>
 
